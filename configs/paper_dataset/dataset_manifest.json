@@ -1,0 +1,434 @@
+{
+  "config": {
+    "output_dir": "ACRL/configs/paper_dataset",
+    "map_size": 96,
+    "h_omega": 12,
+    "n_stages": 8,
+    "train_n": 16,
+    "val_n": 8,
+    "test_n": 8,
+    "tol": 0.1,
+    "seed": 42,
+    "calibrate_samples": 40,
+    "normalizer": "ACRL/configs/paper_dataset/normalizer.json",
+    "workers": 4
+  },
+  "normalizer": {
+    "tbc_raw_min": 4.042713126479595,
+    "tbc_raw_max": 40.68709048288142,
+    "shc_raw_min": 0.012101720102229032,
+    "shc_raw_max": 0.21718382079687157,
+    "max_level": 8.0
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "train": {
+        "band": [
+          0.0,
+          1.0
+        ],
+        "target_midpoint": 0.5,
+        "n_instances": 16,
+        "tbc_mean": 0.6108122225463523,
+        "tbc_std": 0.33234728617187187,
+        "shc_mean": 0.49999999095034803,
+        "shc_std": 2.135811918867054e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.5625,
+        "mean_pairwise_workspace_iou": 0.35619588283103926
+      },
+      "val": {
+        "band": [
+          0.0,
+          1.0
+        ],
+        "target_midpoint": 0.5,
+        "n_instances": 8,
+        "tbc_mean": 0.5986169338247689,
+        "tbc_std": 0.25730416825622593,
+        "shc_mean": 0.5000000139472078,
+        "shc_std": 2.242233379915534e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.875,
+        "mean_pairwise_workspace_iou": 0.39808829268841955
+      },
+      "test": {
+        "band": [
+          0.0,
+          1.0
+        ],
+        "target_midpoint": 0.5,
+        "n_instances": 8,
+        "tbc_mean": 0.6031861118062499,
+        "tbc_std": 0.32090750488420794,
+        "shc_mean": 0.4999999895873549,
+        "shc_std": 2.6367117135339323e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.5,
+        "mean_pairwise_workspace_iou": 0.2869793599181457
+      }
+    },
+    {
+      "stage": 2,
+      "train": {
+        "band": [
+          1.0,
+          2.0
+        ],
+        "target_midpoint": 1.5,
+        "n_instances": 16,
+        "tbc_mean": 1.6023004172350321,
+        "tbc_std": 0.37201824830418395,
+        "shc_mean": 1.5000000203525259,
+        "shc_std": 5.103585509321341e-08,
+        "tbc_within_10pct_or_band": 0.875,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.25,
+        "mean_pairwise_workspace_iou": 0.36479923643412654
+      },
+      "val": {
+        "band": [
+          1.0,
+          2.0
+        ],
+        "target_midpoint": 1.5,
+        "n_instances": 8,
+        "tbc_mean": 1.4184958909539978,
+        "tbc_std": 0.2628040444410832,
+        "shc_mean": 1.499999997680133,
+        "shc_std": 4.789195793513808e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.0,
+        "mean_pairwise_workspace_iou": 0.33049884480312014
+      },
+      "test": {
+        "band": [
+          1.0,
+          2.0
+        ],
+        "target_midpoint": 1.5,
+        "n_instances": 8,
+        "tbc_mean": 1.4979590411509454,
+        "tbc_std": 0.4381800797255162,
+        "shc_mean": 1.5000000183055393,
+        "shc_std": 4.411745190669124e-08,
+        "tbc_within_10pct_or_band": 0.875,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.125,
+        "mean_pairwise_workspace_iou": 0.38837847762410976
+      }
+    },
+    {
+      "stage": 3,
+      "train": {
+        "band": [
+          2.0,
+          3.0
+        ],
+        "target_midpoint": 2.5,
+        "n_instances": 16,
+        "tbc_mean": 2.543203946513234,
+        "tbc_std": 0.29818883697661897,
+        "shc_mean": 2.5000000118180585,
+        "shc_std": 8.218751724746846e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.375,
+        "mean_pairwise_workspace_iou": 0.27013065631725225
+      },
+      "val": {
+        "band": [
+          2.0,
+          3.0
+        ],
+        "target_midpoint": 2.5,
+        "n_instances": 8,
+        "tbc_mean": 2.4468020468365888,
+        "tbc_std": 0.29625574716435515,
+        "shc_mean": 2.500000054633014,
+        "shc_std": 4.076096735947482e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 1.875,
+        "mean_pairwise_workspace_iou": 0.3633819636370347
+      },
+      "test": {
+        "band": [
+          2.0,
+          3.0
+        ],
+        "target_midpoint": 2.5,
+        "n_instances": 8,
+        "tbc_mean": 2.4326160275884487,
+        "tbc_std": 0.44490235556094754,
+        "shc_mean": 2.499999987792672,
+        "shc_std": 6.127977893750103e-08,
+        "tbc_within_10pct_or_band": 0.875,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.125,
+        "mean_pairwise_workspace_iou": 0.2739962341136067
+      }
+    },
+    {
+      "stage": 4,
+      "train": {
+        "band": [
+          3.0,
+          4.0
+        ],
+        "target_midpoint": 3.5,
+        "n_instances": 16,
+        "tbc_mean": 3.5729536530287582,
+        "tbc_std": 0.30744431736068667,
+        "shc_mean": 3.500000018441566,
+        "shc_std": 9.515894322612032e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 1.875,
+        "mean_pairwise_workspace_iou": 0.2249573515813366
+      },
+      "val": {
+        "band": [
+          3.0,
+          4.0
+        ],
+        "target_midpoint": 3.5,
+        "n_instances": 8,
+        "tbc_mean": 3.5832510947204637,
+        "tbc_std": 0.18944846042109095,
+        "shc_mean": 3.4999999814379286,
+        "shc_std": 8.685473437857475e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 1.875,
+        "mean_pairwise_workspace_iou": 0.2789496963397295
+      },
+      "test": {
+        "band": [
+          3.0,
+          4.0
+        ],
+        "target_midpoint": 3.5,
+        "n_instances": 8,
+        "tbc_mean": 3.535201064800238,
+        "tbc_std": 0.2786663221201158,
+        "shc_mean": 3.49999998866776,
+        "shc_std": 1.2850156266451095e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.625,
+        "mean_pairwise_workspace_iou": 0.2356972572265436
+      }
+    },
+    {
+      "stage": 5,
+      "train": {
+        "band": [
+          4.0,
+          5.0
+        ],
+        "target_midpoint": 4.5,
+        "n_instances": 16,
+        "tbc_mean": 4.547869739684641,
+        "tbc_std": 0.3074057829022277,
+        "shc_mean": 4.4999999896985425,
+        "shc_std": 1.283659962305868e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.125,
+        "mean_pairwise_workspace_iou": 0.2466587040627994
+      },
+      "val": {
+        "band": [
+          4.0,
+          5.0
+        ],
+        "target_midpoint": 4.5,
+        "n_instances": 8,
+        "tbc_mean": 4.576635832769908,
+        "tbc_std": 0.4029505738860828,
+        "shc_mean": 4.500000086719311,
+        "shc_std": 1.3810843919570046e-07,
+        "tbc_within_10pct_or_band": 0.875,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.75,
+        "mean_pairwise_workspace_iou": 0.2636838260474189
+      },
+      "test": {
+        "band": [
+          4.0,
+          5.0
+        ],
+        "target_midpoint": 4.5,
+        "n_instances": 8,
+        "tbc_mean": 4.358924573601697,
+        "tbc_std": 0.23679451819189612,
+        "shc_mean": 4.499999962481169,
+        "shc_std": 8.601362515750616e-08,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 1.5,
+        "mean_pairwise_workspace_iou": 0.3100443152371883
+      }
+    },
+    {
+      "stage": 6,
+      "train": {
+        "band": [
+          5.0,
+          6.0
+        ],
+        "target_midpoint": 5.5,
+        "n_instances": 16,
+        "tbc_mean": 5.521057727152719,
+        "tbc_std": 0.2699740268277143,
+        "shc_mean": 5.500000000156534,
+        "shc_std": 1.465971399107499e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 1.375,
+        "mean_pairwise_workspace_iou": 0.3218149619000608
+      },
+      "val": {
+        "band": [
+          5.0,
+          6.0
+        ],
+        "target_midpoint": 5.5,
+        "n_instances": 8,
+        "tbc_mean": 5.371217596165694,
+        "tbc_std": 0.3118426730961001,
+        "shc_mean": 5.499999955184851,
+        "shc_std": 1.7724168431734826e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.875,
+        "mean_pairwise_workspace_iou": 0.3471692548542954
+      },
+      "test": {
+        "band": [
+          5.0,
+          6.0
+        ],
+        "target_midpoint": 5.5,
+        "n_instances": 8,
+        "tbc_mean": 5.338604065010406,
+        "tbc_std": 0.12416404342596635,
+        "shc_mean": 5.499999918031568,
+        "shc_std": 1.7320389695928018e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 1.625,
+        "mean_pairwise_workspace_iou": 0.29181826117871384
+      }
+    },
+    {
+      "stage": 7,
+      "train": {
+        "band": [
+          6.0,
+          7.0
+        ],
+        "target_midpoint": 6.5,
+        "n_instances": 16,
+        "tbc_mean": 6.526876517813885,
+        "tbc_std": 0.446347579970898,
+        "shc_mean": 6.500000004258085,
+        "shc_std": 1.4593143164224784e-07,
+        "tbc_within_10pct_or_band": 0.9375,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 3.4375,
+        "mean_pairwise_workspace_iou": 0.30367508448681657
+      },
+      "val": {
+        "band": [
+          6.0,
+          7.0
+        ],
+        "target_midpoint": 6.5,
+        "n_instances": 8,
+        "tbc_mean": 6.5553975710822625,
+        "tbc_std": 0.5447754339987237,
+        "shc_mean": 6.500000040861993,
+        "shc_std": 1.4836692821165294e-07,
+        "tbc_within_10pct_or_band": 0.875,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.75,
+        "mean_pairwise_workspace_iou": 0.28283244559194637
+      },
+      "test": {
+        "band": [
+          6.0,
+          7.0
+        ],
+        "target_midpoint": 6.5,
+        "n_instances": 8,
+        "tbc_mean": 6.47607017438898,
+        "tbc_std": 0.39037181221890843,
+        "shc_mean": 6.499999896643497,
+        "shc_std": 1.466125813190056e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.25,
+        "mean_pairwise_workspace_iou": 0.28220113956678694
+      }
+    },
+    {
+      "stage": 8,
+      "train": {
+        "band": [
+          7.0,
+          8.0
+        ],
+        "target_midpoint": 7.5,
+        "n_instances": 16,
+        "tbc_mean": 7.597547092015558,
+        "tbc_std": 0.4199478299236815,
+        "shc_mean": 7.500000011910425,
+        "shc_std": 1.7566347954996806e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.375,
+        "mean_pairwise_workspace_iou": 0.2677936763507802
+      },
+      "val": {
+        "band": [
+          7.0,
+          8.0
+        ],
+        "target_midpoint": 7.5,
+        "n_instances": 8,
+        "tbc_mean": 7.7856434129278345,
+        "tbc_std": 0.41804078505039477,
+        "shc_mean": 7.5000000213644995,
+        "shc_std": 1.706848374586275e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.875,
+        "mean_pairwise_workspace_iou": 0.2994784304439735
+      },
+      "test": {
+        "band": [
+          7.0,
+          8.0
+        ],
+        "target_midpoint": 7.5,
+        "n_instances": 8,
+        "tbc_mean": 7.5886583310955,
+        "tbc_std": 0.4506638700763277,
+        "shc_mean": 7.499999915348248,
+        "shc_std": 1.787279323628234e-07,
+        "tbc_within_10pct_or_band": 1.0,
+        "shc_within_10pct_or_band": 1.0,
+        "mean_morph_steps": 2.75,
+        "mean_pairwise_workspace_iou": 0.2862010953369104
+      }
+    }
+  ],
+  "generation_time_sec": 119.08874845504761
+}

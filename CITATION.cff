@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "ACRL: Structured Multi-Context Reinforcement Learning for Complex Coverage Path Planning"
+message: "If you use this software, please cite our paper."
+type: software
+license: MIT
+authors:
+  - family-names: "Li"
+    given-names: "Jingwen"
+  - family-names: "Liu"
+    given-names: "Yizhou"
+  - family-names: "Ma"
+    given-names: "Yining"
+  - family-names: "Zhou"
+    given-names: "Jianan"
+  - family-names: "Zheng"
+    given-names: "Qinmin"
+  - family-names: "Cao"
+    given-names: "Zhiguang"
+preferred-citation:
+  type: conference-paper
+  title: "ACRL: Structured Multi-Context Reinforcement Learning for Complex Coverage Path Planning"
+  authors:
+    - family-names: "Li"
+      given-names: "Jingwen"
+    - family-names: "Liu"
+      given-names: "Yizhou"
+    - family-names: "Ma"
+      given-names: "Yining"
+    - family-names: "Zhou"
+      given-names: "Jianan"
+    - family-names: "Zheng"
+      given-names: "Qinmin"
+    - family-names: "Cao"
+      given-names: "Zhiguang"
+  year: 2027
+  book-title: "Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+  note: "SIGKDD 2027 Research Track, Cycle 1"

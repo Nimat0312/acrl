@@ -1,0 +1,13 @@
+# Tested with the repository's `venv` (Python 3.9, CUDA 12.6, RTX 4060 Laptop).
+# CPU-only installation also works: pip install torch==1.13.1+cpu ...
+torch>=1.13.1
+stable-baselines3==1.6.2
+gym==0.21.0
+numpy>=1.23.5,<2.0
+scipy>=1.9.1
+scikit-image>=0.20.0
+opencv-python>=4.6.0
+pandas>=1.5.0
+matplotlib>=3.6.0
+Pillow>=9.0.0
+pytest>=7.0.0

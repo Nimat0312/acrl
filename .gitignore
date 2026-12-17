@@ -1,0 +1,41 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Training runs, checkpoints, and logs
+runs/
+experiments/
+logs/
+*.log
+
+# Generated datasets, model weights, and experiment outputs
+configs/pools*/
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.csv
+
+# Secrets / environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
